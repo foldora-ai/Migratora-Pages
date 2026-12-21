@@ -5,7 +5,7 @@
     "type":  "module",
     "scripts":  {
                     "dev":  "vite --host 127.0.0.1",
-                    "build":  "vite build \u0026\u0026 tsx --tsconfig tsconfig.app.json scripts/generate-static-pages.tsx \u0026\u0026 node scripts/check-public-artifacts.mjs",
+                    "build":  "vite build \u0026\u0026 esbuild scripts/generate-static-pages.tsx --bundle --platform=node --format=cjs --packages=external --tsconfig=tsconfig.app.json --outfile=node_modules/.cache/generate-static-pages.cjs && node node_modules/.cache/generate-static-pages.cjs \u0026\u0026 node scripts/check-public-artifacts.mjs",
                     "preview":  "vite preview --host 127.0.0.1"
                 },
     "dependencies":  {
