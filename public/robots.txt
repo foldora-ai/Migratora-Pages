@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://migratora.computoraai.com/sitemap.xml

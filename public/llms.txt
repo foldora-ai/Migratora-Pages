@@ -1,0 +1,12 @@
+﻿# Migratora
+
+Migratora is a Windows x64 desktop application for selective application preference backup, installed-app migration planning, encrypted personal file backup and restore.
+
+- [Overview](/)
+- [Installation](/docs/install/)
+- [Purchase and delivery](/docs/purchase/)
+- [Privacy](/docs/privacy/)
+- [Terms and license](/legal/terms/)
+- [Refund information](/legal/refunds/)
+
+Proposed one-time purchase price: $39.99 USD. Checkout is unavailable.
