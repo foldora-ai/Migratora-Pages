@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   "use strict";
 
   if (window.MigratoraPrivacy) return;
@@ -145,13 +145,13 @@
         "<div class=\"migratora-privacy-actions\">" +
         "<button type=\"button\" data-reject>Refuser</button>" +
         "<button type=\"button\" data-accept>Autoriser</button>" +
-        "<a href=\"/docs/privacy/\" lang=\"en\">DÃ©tails (en anglais)</a>" +
+        "<a href=\"/legal/privacy/\" lang=\"en\">DÃ©tails (en anglais)</a>" +
         "</div>"
-      : "<p><strong>Privacy choices</strong><br>Save your preference for optional services? Analytics and support chat are currently inactive.</p>" +
+      : "<p><strong>Privacy choices</strong><br>Allow optional website analytics when configured?</p>" +
         "<div class=\"migratora-privacy-actions\">" +
         "<button type=\"button\" data-reject>Reject</button>" +
         "<button type=\"button\" data-accept>Allow</button>" +
-        "<a href=\"/docs/privacy/\">Privacy details</a>" +
+        "<a href=\"/legal/privacy/\">Privacy details</a>" +
         "</div>";
     document.body.appendChild(banner);
 
