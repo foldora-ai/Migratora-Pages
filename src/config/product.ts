@@ -11,7 +11,7 @@ export const site = {
 
 export const product = {
   productName: "Migratora",
-  price: { amount: 39.99, currency: "USD", display: "$39.99", label: "Lifetime license", billing: "one-time purchase" },
+  price: { amount: 29.99, currency: "USD", display: "$29.99", label: "Lifetime license", billing: "one-time purchase" },
   checkout: {
     enabled: false,
     paddle: {

@@ -13,9 +13,9 @@ export const pages = {
   },
   "docs/purchase": {
     title: "Purchase and delivery",
-    description: "Purchase Migratora for $39.99 USD with a perpetual two-device individual license.",
+    description: "Purchase Migratora for $29.99 USD with a perpetual two-device individual license.",
     sections: [
-      { title: "Price and availability", content: "Migratora costs $39.99 USD as a one-time purchase for two Windows PCs. No subscription or renewal fee. Applicable taxes and payment details are shown at checkout." + (product.checkout.enabled ? "" : " Sales will open after payment-provider approval.") },
+      { title: "Price and availability", content: "Migratora costs $29.99 USD as a one-time purchase for two Windows PCs. No subscription or renewal fee. Applicable taxes and payment details are shown at checkout." + (product.checkout.enabled ? "" : " Sales will open after payment-provider approval.") },
       { title: "Delivery", content: "Computora AI sends your license key and official installation instructions by email after verifying payment. Keep your receipt and license key in a safe place." },
       { title: "Purchase support", content: "If delivery or activation fails, retain your order reference and contact support@computoraai.com. Never send your archive password or license key in an unsolicited message." },
     ],
@@ -44,7 +44,7 @@ export const pages = {
     title: "Terms of Service and Software License",
     description: "Migratora perpetual individual software license, device allowance and purchase terms.",
     sections: [
-      { title: "License grant", content: "Computora AI grants the purchaser a perpetual individual license to use Migratora on up to two Windows PCs for ordinary personal and individual professional use, subject to these terms. The $39.99 USD purchase is a one-time payment with no subscription or renewal fee." },
+      { title: "License grant", content: "Computora AI grants the purchaser a perpetual individual license to use Migratora on up to two Windows PCs for ordinary personal and individual professional use, subject to these terms. The $29.99 USD purchase is a one-time payment with no subscription or renewal fee." },
       { title: "Activation and replacements", content: "Internet access is required for license activation and validation. Legitimate computer replacements and reinstallations may be arranged through support@computoraai.com. Unauthorized redistribution, resale and public sharing of license keys are prohibited." },
       { title: "Updates", content: "Free updates to Migratora, including major upgrades, are included when released. Separate new products are not included. There is no promise of indefinite software development or compatibility with every future operating system." },
       { title: "Your migration responsibilities", content: "Only back up and transfer files and settings you are authorized to use. Review restore previews, keep independent backups of important information and retain the archive password." },
