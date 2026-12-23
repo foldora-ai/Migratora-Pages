@@ -9,4 +9,4 @@ Migratora is a Windows x64 desktop application for selective application prefere
 - [Terms and license](/legal/terms/)
 - [Refund information](/legal/refunds/)
 
-Proposed one-time purchase price: $29.99 USD. Checkout is unavailable.
+One-time purchase price: $29.99 USD. Purchase through the official website's Paddle checkout. The Windows installer is available from the product page.

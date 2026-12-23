@@ -32,7 +32,7 @@ async function ensurePaddle(): Promise<LivePaddleApi> {
       script.onload = () => resolve();
       script.onerror = () => {
         script.remove();
-        reject(new Error("Paddle could not load. Please retry or use Gumroad."));
+        reject(new Error("Paddle could not load. Please retry."));
       };
       document.head.append(script);
     });

@@ -28,7 +28,7 @@ export default function PricingSection() {
             <p className="mt-3 text-sm text-muted-foreground">Perpetual individual license for two PCs, including free updates to Migratora when released. Applicable taxes are shown at checkout.</p>
             <div className="mt-8 flex flex-col gap-3">
               <PaddleCheckoutButton />
-              {gumroadUrl ? <a href={gumroadUrl} target="_blank" rel="noopener noreferrer" className={alternativeClass} onClick={() => trackEvent("begin_checkout", { checkout_provider: "gumroad", checkout_location: "pricing", currency: product.price.currency, value: product.price.amount })}>Buy via Gumroad</a> : <button type="button" disabled className={alternativeClass}>Buy via Gumroad — unavailable</button>}
+              {gumroadUrl && <a href={gumroadUrl} target="_blank" rel="noopener noreferrer" className={alternativeClass} onClick={() => trackEvent("begin_checkout", { checkout_provider: "gumroad", checkout_location: "pricing", currency: product.price.currency, value: product.price.amount })}>Buy via Gumroad</a>}
             </div>
             <div className="mt-6 flex items-start gap-2 text-sm text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" /><p>{product.checkout.enabled ? "Your license key and installation instructions will be delivered by email after payment verification." : "Purchases will open after payment-provider approval."}</p></div>
             <p className="mt-4 text-center text-xs text-muted-foreground"><a href="/docs/purchase/" className="underline underline-offset-4">Purchase and delivery information</a></p>

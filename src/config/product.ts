@@ -13,7 +13,7 @@ export const product = {
   productName: "Migratora",
   price: { amount: 29.99, currency: "USD", display: "$29.99", label: "Lifetime license", billing: "one-time purchase" },
   checkout: {
-    enabled: false,
+    enabled: true,
     paddle: {
       liveEnabled: env.VITE_PADDLE_LIVE_ENABLED === "true",
       clientToken: (env.VITE_PADDLE_LIVE_CLIENT_TOKEN ?? "").trim(),
@@ -22,7 +22,7 @@ export const product = {
     gumroadUrl: (env.VITE_GUMROAD_CHECKOUT_URL ?? "").trim(),
   },
   download: {
-    enabled: false,
+    enabled: true,
     url: (env.VITE_INSTALLER_URL ?? "").trim(),
   },
   platforms: {
