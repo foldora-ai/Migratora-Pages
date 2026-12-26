@@ -18,7 +18,7 @@ const SeoHead = ({
   description,
   canonical,
   image = absoluteUrl("evidence/backup.png"),
-  robots = "noindex,follow",
+  robots = "index,follow",
   type = "website",
   publishedTime,
   modifiedTime,

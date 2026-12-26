@@ -3,9 +3,9 @@ import { product } from "@/config/product";
 export const pages = {
   "docs/install": {
     title: "Install Migratora on Windows",
-    description: "Prepare your Windows PC, install Migratora and activate your license when downloads open.",
+    description: "Prepare your Windows PC, install Migratora and activate it with your license key.",
     sections: [
-      { title: "System requirements", content: "Migratora is packaged as a 64-bit Windows MSI installer. Use a supported Windows x64 PC with sufficient disk space for archives and restored files. Check the final compatibility list when the release becomes available." },
+      { title: "System requirements", content: "Migratora is packaged as a 64-bit Windows MSI installer. Use a supported Windows x64 PC with sufficient disk space for archives and restored files. Check the system requirements before installation." },
       { title: "Install the application", content: product.download.enabled ? "Download the official Windows MSI from the product page, run it and follow the Windows installer. Open Migratora from the Start menu." : "When distribution opens, download the official MSI from the delivery instructions, run it and follow the Windows installer. Open Migratora from the Start menu. The public installer is currently unavailable." },
       { title: "Activate your license", content: "Open License in Migratora and enter your issued license key. Internet access is required for activation and validation. Keep your key in a secure place." },
       { title: "Prepare both computers", content: "Install Migratora on the computers covered by your license. Install required destination applications, choose backup items on the old PC and store the encrypted archive somewhere accessible to the destination PC." },
@@ -25,7 +25,7 @@ export const pages = {
     description: "How Migratora handles your archives and website privacy choices.",
     sections: [
       { title: "Your archives", content: "Migratora creates encrypted local backups of selected supported preferences or personal files. Keep the archive and its password secure. Moving archives between devices is your responsibility." },
-      { title: "License connectivity", content: "License activation and validation require an internet connection. Final licensing and privacy disclosures will be provided before checkout opens." },
+      { title: "License connectivity", content: "License activation and validation require an internet connection. Review the license terms and privacy policy before purchase." },
       { title: "Website privacy", content: "The website stores your optional-service preference locally. Optional Google Analytics, when configured, is enabled only after your consent. You can change your choice using Privacy Settings in the footer." },
     ],
   },

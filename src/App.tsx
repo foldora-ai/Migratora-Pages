@@ -31,7 +31,7 @@ export default function App({ pathname = "/" }: { pathname?: string }) {
     document.addEventListener("migratora:consent-change", recordPage);
     return () => document.removeEventListener("migratora:consent-change", recordPage);
   }, [pathname, slug, page]);
-  if (slug && !page) return <><Navbar /><main className="content-page-main"><div className="container py-32"><h1 className="text-4xl font-bold">Page not found</h1><a href="/" className="mt-5 inline-block text-primary-readable">Return to Migratora</a></div></main><Footer /></>;
+  if (slug && !page) return <><SeoHead title="Page not found | Migratora" description="This Migratora page could not be found." robots="noindex,follow" /><Navbar /><main className="content-page-main"><div className="container py-32"><h1 className="text-4xl font-bold">Page not found</h1><a href="/" className="mt-5 inline-block text-primary-readable">Return to Migratora</a></div></main><Footer /></>;
   return <div className="min-h-screen bg-background">
     <SeoHead title={page ? `${page.title} | Migratora` : site.title} description={page?.description ?? site.description} canonical={absoluteUrl(slug ? slug + "/" : "")} schema={page ? { "@context": "https://schema.org", "@graph": [breadcrumbSchema([{ name: "Home" }, { name: page.title, route: slug + "/" }])] } : homepageSchema(homepageFaqs)} />
     <Navbar />

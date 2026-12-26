@@ -21,6 +21,12 @@ for (const route of routes) {
     .replace(/<title>.*?<\/title>/s, "")
     .replace("</head>", [metadata.title, metadata.meta, metadata.link, metadata.script].map(tag => tag.toString()).join("\n") + "</head>")
     .replace('<div id="root"></div>', '<div id="root">' + content + '</div>');
+  const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*>/g) ?? [];
+  const robots = html.match(/<meta\b[^>]*name="robots"[^>]*>/g) ?? [];
+  if (canonical.length !== 1 || !canonical[0].includes(`href="${absoluteUrl(route)}"`) ||
+      robots.length !== 1 || !robots[0].includes('content="index,follow"')) {
+    throw new Error("Check canonical and indexing metadata for /" + route);
+  }
   const folder = path.join(output, route);
   fs.mkdirSync(folder, { recursive: true });
   fs.writeFileSync(path.join(folder, "index.html"), html);
