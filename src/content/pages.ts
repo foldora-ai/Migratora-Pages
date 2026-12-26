@@ -1,6 +1,58 @@
 import { product } from "@/config/product";
 
 export const pages = {
+  "guides/transfer-windows-terminal-settings": {
+    title: "Transfer Windows Terminal settings to a new PC",
+    description: "To keep the new PC's shell profiles, move only the preferences you need. Start with one visible change you can check in a fresh Terminal window.",
+    sections: [
+      {
+        title: "Are you moving the window or the shells?",
+        content: "A dark window, tab width and confirmation when closing all tabs are Terminal preferences. A tab that launches a particular shell can depend on an installed program, a starting directory and a profile on the old PC. If you need that tab, first install its shell and check the destination path on the new computer. Migratora transfers selected preferences. It does not recreate your shell environment or import the entire profiles list.",
+      },
+      {
+        title: "1. Match the edition before opening settings.json",
+        content: "Open the edition you use on the old PC and check the settings you care about. Stable, Preview and unpackaged Windows Terminal use separate settings files. On the new PC, open the intended edition, save a preference and close Terminal. Keep an independent copy of its settings.json before making changes. If an edition has no settings file yet, initialize it before trying a restore.",
+      },
+      {
+        title: "2. Choose the smallest transfer",
+        content: "For a single preference, change it directly in Terminal on the new PC. For several settings, select the Windows Terminal preferences in Migratora on the old PC and create an encrypted backup. For example, transfer the theme and tab width mode but leave the new computer's close confirmation setting in place.",
+      },
+      {
+        title: "3. Preview the destination",
+        content: "Transfer the archive to the new PC, open it in Migratora and review the target Terminal edition. Compare the proposed values with what is already there. Leave out changes you want to keep local to this computer. Approve only the overwrites you recognize. If you use Stable and the destination shows Windows Terminal Preview, stop and check the target before applying anything.",
+      },
+      {
+        title: "4. Check a fresh window",
+        content: "Reopen the same edition and inspect the tab bar. Compare the theme and tab widths with the old window. If the window looks right but a particular shell still fails to start, check its executable and startup directory separately. Reapplying the appearance preferences will not install a missing shell.",
+      },
+    ],
+  },
+  "alternatives/cloneapp": {
+    title: "A CloneApp alternative for selective Windows settings backup",
+    description: "Moving to a second Windows PC? Use this checklist to decide whether selected preferences, exported bookmarks and personal files cover the parts of your setup you need.",
+    sections: [
+      {
+        title: "When does Migratora fit a CloneApp workflow?",
+        content: "Consider Migratora if you want to review individual supported settings on a freshly installed PC. If your recovery plan depends on restoring an existing CloneApp backup, keep that backup and its original restore software. Migratora needs its own archive. Make a new one while you still have access to the working Windows account.",
+      },
+      {
+        title: "List what you would miss on Monday morning",
+        content: "Write down one check for each application. For example, you may want Terminal to use a dark theme, your editor to keep its indentation preferences and your browser to show the same bookmarks. Check the proposed items against that list before retiring the old PC. A listed application does not imply every option or plugin is covered.",
+      },
+      {
+        title: "What belongs in the archive?",
+        content: "Migratora supports selected settings for VS Code Stable, Windows Terminal, Git and Notepad++. Check the specific preferences that appear in your backup selection before you depend on them. Plan separately for plugins and open editing sessions. Export bookmarks from Chrome, Edge or Firefox as HTML for bookmark transfer. Keep independent copies of your work files.",
+      },
+      {
+        title: "When to choose another method",
+        content: "If only one preference matters, it may be quicker to set it by hand. For a full application environment, use the application's own export where available and keep the installers and sign-in details you need. An inventory comparison can identify missing applications and version differences, but you still install the applications yourself. A disk image is a different kind of backup.",
+      },
+      {
+        title: "Check a small restore before switching PCs",
+        content: "Create an encrypted archive on the source PC and keep its password separately. Install the destination applications and open them once. Select a few settings from the archive, inspect the restore preview and approve only the intended replacements. Check that the selected preferences survived an application restart. Verify the other items on your list before you retire the original setup.",
+      },
+    ],
+  },
   "docs/install": {
     title: "Install Migratora on Windows",
     description: "Prepare your Windows PC, install Migratora and activate it with your license key.",

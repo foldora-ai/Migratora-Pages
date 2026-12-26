@@ -48,6 +48,10 @@ const FeaturesSection = () => {
             </motion.div>
           ))}
         </div>
+        <nav aria-label="Migration guides" className="mt-8 flex flex-wrap justify-center gap-6 text-primary-readable underline">
+          <a href="/guides/transfer-windows-terminal-settings/">Move Windows Terminal settings to a new PC</a>
+          <a href="/alternatives/cloneapp/">Compare Migratora with a CloneApp workflow</a>
+        </nav>
       </div>
     </section>
   );
