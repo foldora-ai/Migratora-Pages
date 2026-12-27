@@ -22,3 +22,22 @@ export function breadcrumbSchema(items: Array<{ name: string; route?: string }>)
 export function homepageSchema(faqs: FaqItem[]) {
   return { "@context": "https://schema.org", "@graph": [organizationSchema(), websiteSchema(), homepagePageSchema(), softwareApplicationSchema(), faqSchema(faqs)] };
 }
+
+export function plannerSchema(page: { title: string; description: string }, route: string) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbSchema([{ name: "Home" }, { name: page.title, route }]),
+      {
+        "@type": "WebApplication",
+        name: page.title,
+        url: absoluteUrl(route),
+        description: page.description,
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Windows",
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      },
+    ],
+  };
+}

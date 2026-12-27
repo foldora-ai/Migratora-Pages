@@ -1,6 +1,13 @@
 import { product } from "@/config/product";
 
+export const plannerSlug = "free-pc-migration-planner";
+
 export const pages = {
+  [plannerSlug]: {
+    title: "Free PC Migration Planner for Windows",
+    description: "Build a free Windows migration checklist for your applications, files, browser bookmarks and settings. Track each step and export your checklist as a text file.",
+    sections: [],
+  },
   "guides/transfer-windows-terminal-settings": {
     title: "Transfer Windows Terminal settings to a new PC",
     description: "To keep the new PC's shell profiles, move only the preferences you need. Start with one visible change you can check in a fresh Terminal window.",
