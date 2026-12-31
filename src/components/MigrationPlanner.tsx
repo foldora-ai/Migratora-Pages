@@ -135,7 +135,8 @@ export default function MigrationPlanner() {
     </section>
     <section>
       <h2 className="content-section-title">Ready to move your files and settings?</h2>
-      <p className="content-copy">Migratora backs up selected files, bookmarks and supported app settings on Windows. You'll reinstall applications separately.</p>
+      <p className="content-copy">The free checklist records your choices. To transfer the data, Migratora ($29.99 once) backs up selected files, bookmarks and supported app settings on Windows x64. Reinstall programs separately.</p>
+      <p className="content-copy">Before retiring your old PC, open a sample document and photo on the new one. If a copied video stops early, compare it with the original and try copying again. For a damaged original, see <a className="underline" href="https://recoverora.computoraai.com/repair-truncated-camera-mov/">how to check a cut-off camera MOV</a>.</p>
       <a href="/#pricing" className="content-primary-button mt-5">Buy Migratora</a>
     </section>
   </>;
